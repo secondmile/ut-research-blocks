@@ -19,7 +19,7 @@
 	"devDependencies": {
 		"@wordpress/create-block": "^4.82.0",
 		"@wordpress/scripts": "^26.16.0",
-		"glob": "^13.0.4",
+		"glob": "^14.0.6",
 		"husky": "^9.1.7",
 		"lint-staged": "^16.2.7"
 	},
